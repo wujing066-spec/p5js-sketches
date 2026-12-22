@@ -6,6 +6,8 @@
   let current,visible=works;
   const url=w=>'./sketches/'+w.folder+'/index.html';
   const count=n=>String(n).padStart(2,'0');
+  // 按完整公开目录编号，分类筛选时保持同一个序号。作品 id 仍用于匹配原有缩略图。
+  const numbers=new Map(works.map((work,index)=>[work,count(index+1)]));
   const cards=new Map(), pending=[];
   let running=false;
 
@@ -53,7 +55,7 @@
   },{rootMargin:'300px 0px'});
   function view(w){
     current=w;
-    $('#viewerTitle').textContent=w.id+'  /  '+w.title;
+    $('#viewerTitle').textContent=numbers.get(w)+'  /  '+w.title;
     $('#hint').textContent=w.hint;
     $('#source').href=base+w.folder;
     $('#solo').href=url(w);
@@ -76,10 +78,10 @@
     const card=document.createElement('button');
     card.className='card';
     card.dataset.id=w.id;
-    card.setAttribute('aria-label','打开 '+w.title+' · '+w.kind);
+    card.setAttribute('aria-label','打开 '+numbers.get(w)+' '+w.title+' · '+w.kind);
     card.innerHTML='<div class="thumb"><canvas width="510" height="680"></canvas><em>正在绘制…</em><i>↗</i></div><b></b><span></span>';
     card.querySelector('b').textContent=w.title;
-    card.querySelector('span').textContent=w.id+'  /  '+w.kind+'  ·  '+w.tool;
+    card.querySelector('span').textContent=numbers.get(w)+'  /  '+w.kind+'  ·  '+w.tool;
     card.onclick=()=>view(w);
     cards.set(w,card);
     observer.observe(card);
