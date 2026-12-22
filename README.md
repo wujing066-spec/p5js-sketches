@@ -22,6 +22,10 @@
 | 14 | [线长成屋](https://wujing066-spec.github.io/p5js-sketches/sketches/14-thread-figure-house/) | 互动 | 反复划过胸口，红线落地变黑，线堆向上长成房屋。 | [Canvas](./sketches/14-thread-figure-house/) |
 | 15 | [弹簧圣诞树](https://wujing066-spec.github.io/p5js-sketches/sketches/15-christmas-tree-spring-film/) | 动画 | 红星压下，五层圆盘弹开再回拢，光球绕树旋转。12 秒。 | [p5.js](./sketches/15-christmas-tree-spring-film/) |
 | 16 | [礼盒圣诞树](https://wujing066-spec.github.io/p5js-sketches/sketches/16-gift-tree-film/) | 动画 | 礼盒依次落位，顶盒整体移走，金星弹起。25 秒。 | [p5.js](./sketches/16-gift-tree-film/) |
+| 19 | [滚 · 霓虹弹跳](https://wujing066-spec.github.io/p5js-sketches/sketches/19-neon-bounce/) | 动画 | 点击播放。彩色的「滚」字分批跃下楼梯，每次落地都会响起弹球声。20.4 秒。 | [p5.js](./sketches/19-neon-bounce/) |
+| 21 | [好的收到](https://wujing066-spec.github.io/p5js-sketches/sketches/21-message-tie/) | 动画 | 点击播放。27 条「好的收到」伴着提示音从两侧弹出，在白衬衫上叠成领带。9.6 秒。 | [p5.js](./sketches/21-message-tie/) |
+
+《滚 · 霓虹弹跳》和《好的收到》的音效由浏览器实时合成。点击画面可播放或暂停，拖动进度条可查看任意一刻。
 
 ## 在本地运行
 
