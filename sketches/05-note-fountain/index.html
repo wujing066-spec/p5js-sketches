@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#24221e">
+<title>音符喷泉</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#24221e;color:#e9e1d2;font:14px "Microsoft YaHei",sans-serif}
+  main{min-height:100svh;display:grid;justify-items:center;align-content:center;gap:12px;padding:12px}
+  #stage{width:min(calc(100vw - 24px),calc((100svh - 75px)*.75),810px);aspect-ratio:3/4;background:#f5f0e5;overflow:hidden;box-shadow:0 15px 50px #0008}
+  canvas{display:block;width:100%!important;height:100%!important;touch-action:none;cursor:none}
+  button{font:inherit;color:inherit;background:transparent;border:1px solid #72685d;border-radius:4px;padding:8px 14px;cursor:pointer}
+  button:hover,button:focus-visible{background:#463c30}
+  .controls{display:flex;gap:9px;align-items:center}
+  [data-render] main{display:block;min-height:0;padding:0}
+  [data-render] #stage{width:100vw;box-shadow:none}
+  [data-render] .controls{display:none}
+</style>
+<main>
+  <section id="stage" aria-label="音符喷泉"></section>
+  <div class="controls">
+    <button id="demo" type="button">播放演示</button>
+    <button id="reset" type="button">恢复乐谱</button>
+  </div>
+</main>
+<script src="../../vendor/p5.min.js"></script>
+<script src="../../vendor/matter.min.js"></script>
+<script src="score.js"></script>
+<script src="sketch.js"></script>
+
+<script src="../../assets/thumbnail.js" data-number="05"></script>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#20323a">
+<title>燕子来信</title>
+<style>
+  :root { background: #20323a; color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    background: radial-gradient(ellipse at 50% 32%, #344d59, #1e3038 78%);
+  }
+  main { display: grid; justify-items: center; gap: 13px; padding: 16px 0 11px; }
+  #stage {
+    width: min(calc(100vw - 24px), calc((100svh - 84px) * .75), 675px);
+    aspect-ratio: 3 / 4;
+    background: #99d1ee;
+    box-shadow: 0 18px 60px #0a182553, 0 0 0 1px #ddf6ff33;
+    overflow: hidden;
+  }
+  #stage canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .controls { display: flex; gap: 10px; }
+  button {
+    font: 20px system-ui, sans-serif;
+    line-height: 1;
+    width: 41px;
+    height: 36px;
+    border: 1px solid #b7dcf070;
+    border-radius: 3px;
+    color: #e2f4ff;
+    background: transparent;
+    cursor: pointer;
+  }
+  button:hover { background: #e2f4ff20; }
+  button:focus-visible, canvas:focus-visible { outline: 2px solid #e2f4ff; outline-offset: 3px; }
+  html[data-render] body { background: #99d1ee; display: block; min-height: 0; }
+  html[data-render] main { display: block; padding: 0; }
+  html[data-render] #stage { width: 100vw; box-shadow: none; }
+  html[data-render] .controls { display: none; }
+  @media (max-width: 530px) {
+    #stage { width: min(100vw, calc((100svh - 62px) * .75)); }
+    main { padding: 0; }
+  }
+</style>
+<main>
+  <section id="stage" aria-label="燕子来信互动动画"></section>
+  <div class="controls" aria-label="播放控制">
+    <button type="button" id="play" title="播放完整演示" aria-label="播放完整演示">▷</button>
+    <button type="button" id="reset" title="重新打开信封" aria-label="重新打开信封">↻</button>
+  </div>
+</main>
+<script src="../../vendor/p5.min.js"></script>
+<script src="sketch.js"></script>
+
+<script src="../../assets/thumbnail.js" data-number="02"></script>

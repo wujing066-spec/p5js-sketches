@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>字符云</title>
+<style>html,body{margin:0;background:#32669f}canvas{display:block}body{min-height:100svh;display:grid;place-items:center}main{display:grid;justify-items:center;gap:10px}#stage{width:min(100vw,calc((100svh - 62px) * .75),810px);aspect-ratio:3/4;overflow:hidden}canvas{width:100%!important;height:100%!important;touch-action:manipulation;cursor:pointer}button{font:14px sans-serif;padding:6px 14px;border:1px solid;border-radius:3px;background:none;color:#fff;cursor:pointer}</style>
+<main><section id="stage"><canvas width="900" height="1200"></canvas></section><button id="reset">恢复云层</button></main>
+<script src="../../vendor/p5.min.js"></script>
+<script src="scene.js"></script>
+<script src="sketch.js"></script>
+
+<script src="../../assets/thumbnail.js" data-number="11"></script>

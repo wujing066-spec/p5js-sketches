@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191c16">
+<title>代码猪</title>
+<style>
+  :root {
+    color-scheme: dark;
+    font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    color: #edeadd;
+    background: #191c16;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main {
+    min-height: 100svh;
+    width: min(1240px, 100%);
+    margin: auto;
+    padding: 36px clamp(26px, 6vw, 92px);
+    display: grid;
+    grid-template-columns: minmax(226px, 0.7fr) minmax(0, 1.3fr);
+    gap: clamp(35px, 6vw, 96px);
+    align-items: center;
+  }
+  header { max-width: 320px; }
+  .eyebrow {
+    color: #b3bd8d;
+    font-size: 12px;
+    letter-spacing: .19em;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 20px;
+  }
+  .eyebrow::before { content: ""; width: 22px; height: 1px; background: #b3bd8d; }
+  h1 {
+    margin: 0 0 22px;
+    font-family: "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+    font-weight: 700;
+    font-size: clamp(46px, 6.4vw, 92px);
+    line-height: 1.06;
+    letter-spacing: -.07em;
+  }
+  #hint { margin: 0; min-height: 3.6em; font-size: 15px; line-height: 1.8; color: #c5c4b6; }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  button {
+    font: inherit;
+    font-size: 13px;
+    padding: 11px 15px;
+    border: 1px solid #61664e;
+    border-radius: 3px;
+    background: transparent;
+    color: #edeadd;
+    cursor: pointer;
+  }
+  button:hover { border-color: #c2ce94; }
+  button.primary { background: #c2ce94; color: #222719; border-color: #c2ce94; }
+  button.primary:hover { background: #d1dbaa; }
+  button:focus-visible, canvas:focus-visible { outline: 2px solid #c2ce94; outline-offset: 5px; }
+  #stage {
+    width: min(100%, calc((100svh - 72px) * .75), 600px);
+    aspect-ratio: 3 / 4;
+    justify-self: center;
+    overflow: hidden;
+    background: #efeadc;
+    box-shadow: 0 20px 60px #0006, 0 0 0 1px #f3ead129;
+  }
+  #stage canvas { display: block; width: 100% !important; height: 100% !important; touch-action: none; cursor: none; }
+  html[data-render] body { background: #efeadc; }
+  html[data-render] main { min-height: 0; display: block; padding: 0; width: 100%; }
+  html[data-render] header { display: none; }
+  html[data-render] #stage { width: 100vw; box-shadow: none; }
+  @media (max-width: 740px) {
+    main { display: flex; flex-direction: column; gap: 21px; padding: 23px 20px 33px; }
+    header { width: min(100%, 510px); max-width: none; }
+    .eyebrow { margin-bottom: 10px; }
+    h1 { margin-bottom: 9px; }
+    #hint { min-height: 0; font-size: 13px; }
+    .controls { margin-top: 13px; }
+    #stage { width: min(100%, 510px); }
+  }
+</style>
+<main>
+  <header>
+    <p class="eyebrow">互动习作</p>
+    <h1>代码猪</h1>
+    <p id="hint" aria-live="polite">点一下猪，露出它的代码。</p>
+    <div class="controls">
+      <button class="primary" id="demo" type="button"><span aria-hidden="true">▷&nbsp;</span> 播放演示</button>
+      <button id="reset" type="button">重置画面</button>
+    </div>
+  </header>
+  <section id="stage" aria-label="代码猪互动动画"></section>
+</main>
+<script src="../../vendor/p5.min.js"></script><script src="../../vendor/matter.min.js"></script>
+<script src="sketch.js"></script>
+
+<script src="../../assets/thumbnail.js" data-number="01"></script>

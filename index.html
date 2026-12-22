@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f0">
+  <meta name="description" content="wujing066-spec 的 p5.js 创意编程练习集。在线探索图形、动画和交互，查看每件作品的源代码。">
+  <title>p5.js Sketchbook · wujing066-spec</title>
+
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/cover.js"></script>
+  <script defer src="./gallery.js"></script>
+  <script defer src="./assets/gallery.js"></script>
+</head>
+<body>
+  <header class="frame">
+    <a class="identity" href="./"><span class="logo" aria-hidden="true"></span>wujing066-spec</a>
+    <nav aria-label="主导航">
+      <a href="#works">作品目录</a>
+      <a href="https://github.com/wujing066-spec/p5js-sketches" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="frame">
+    <section class="hero" aria-label="创意编程练习集">
+      <div class="copy">
+        <p class="eyebrow"><span></span> CREATIVE CODING</p>
+        <h1>p5.js <br>Sketchbook<span>.</span></h1>
+        <p class="intro">创意编程练习集</p>
+        <p class="caption">用代码画图，让线条随时间、鼠标和触摸而变化。</p>
+      </div>
+      <figure>
+        <div class="paper">
+          <canvas id="print" aria-label="由多层细线绘成的动态几何图案，移动指针或在画面内拖动可以改变形状。"></canvas>
+          <span class="cross tl" aria-hidden="true"></span><span class="cross tr" aria-hidden="true"></span>
+          <span class="cross bl" aria-hidden="true"></span><span class="cross br" aria-hidden="true"></span>
+        </div>
+        <figcaption>
+          <span id="counter" aria-live="polite">FIG. 01 / 04</span>
+          <div class="tools">
+            <button id="motion" type="button" aria-label="暂停动效" title="暂停动效">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path id="motionIcon" d="M6 3V17M14 3V17"/></svg>
+            </button>
+            <button id="change" type="button">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5H5Q7 5 10 10T15 15H18M15 12L18 15L15 18M2 15H5Q7 15 8 13M12 7Q13 5 15 5H18M15 2L18 5L15 8"/></svg>换个图案
+            </button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="works">
+      <div class="sectionHead"><h2>作品目录 <sup id="number"></sup></h2><div id="filters" role="group" aria-label="作品分类"></div></div>
+      <div id="list"></div>
+      <p id="empty">第一批练习正在整理中。</p>
+      <noscript>请启用 JavaScript 以浏览互动封面和作品。</noscript>
+    </section>
+  </main>
+  <footer class="frame"><a href="https://github.com/wujing066-spec">@wujing066-spec</a><a href="https://p5js.org/" target="_blank" rel="noopener">p5.js ↗</a></footer>
+  <dialog aria-labelledby="viewerTitle">
+    <div class="bar"><h2 id="viewerTitle"></h2><button id="close" aria-label="关闭作品">关闭 ×</button></div>
+    <div id="stage"></div>
+    <div class="bar lower">
+      <p id="hint"></p>
+      <div><button id="previous">← 上一件</button><button id="next">下一件 →</button>
+      <a id="source" target="_blank" rel="noopener">源码 ↗</a><a id="solo" target="_blank" rel="noopener">独立打开 ↗</a></div>
+    </div>
+  </dialog>
+</body>
+</html>

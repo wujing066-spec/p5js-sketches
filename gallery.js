@@ -1,0 +1,99 @@
+// 只在这里登记已经放入 sketches/ 的公开作品。每个目录的入口是 index.html。
+const works = [
+  {
+    "id": "01",
+    "folder": "01-code-pig",
+    "title": "代码猪",
+    "kind": "互动",
+    "tool": "p5.js + Matter.js",
+    "hint": "点一下剪影，再划过猪身，让字符落下堆积。"
+  },
+  {
+    "id": "02",
+    "folder": "02-spring-letter",
+    "title": "燕子来信",
+    "kind": "互动",
+    "tool": "p5.js",
+    "hint": "等信封打开，点画面请白色燕子来送花。"
+  },
+  {
+    "id": "03",
+    "folder": "03-shredder",
+    "title": "字母碎纸机",
+    "kind": "动画",
+    "tool": "p5.js + Matter.js",
+    "hint": "白纸卷入碎纸机，等大的英文字母落地堆积。10 秒。"
+  },
+  {
+    "id": "05",
+    "folder": "05-note-fountain",
+    "title": "音符喷泉",
+    "kind": "互动",
+    "tool": "p5.js + Matter.js",
+    "hint": "划过五线谱，或点「播放演示」，看音符脱离谱线。"
+  },
+  {
+    "id": "06",
+    "folder": "06-letter-garden",
+    "title": "字符花丛",
+    "kind": "动画",
+    "tool": "Canvas",
+    "hint": "花丛从细线上长出，右侧吹来的风带走彩色字母。14 秒。"
+  },
+  {
+    "id": "07",
+    "folder": "07-falling-words",
+    "title": "坠落",
+    "kind": "动画",
+    "tool": "Canvas + Matter.js",
+    "hint": "人物下落时闪现汉字，触地后逐层散开。8 秒，金属碰撞声可选。"
+  },
+  {
+    "id": "08",
+    "folder": "08-letter-rain",
+    "title": "蓝粉字母雨",
+    "kind": "互动",
+    "tool": "p5.js",
+    "hint": "移动指针拨开雨滴，点击加一阵雨，看倒影与涟漪。"
+  },
+  {
+    "id": "10",
+    "folder": "10-laundry",
+    "title": "字符晾衣绳",
+    "kind": "互动",
+    "tool": "p5.js",
+    "hint": "点画面起风，衣摆上的字母从右向左飘落。"
+  },
+  {
+    "id": "11",
+    "folder": "11-cloud-tiles",
+    "title": "字符云",
+    "kind": "互动",
+    "tool": "p5.js",
+    "hint": "点击一朵云，保留明暗的字符拼片会翻转下落。"
+  },
+  {
+    "id": "14",
+    "folder": "14-thread-figure-house",
+    "title": "线长成屋",
+    "kind": "互动",
+    "tool": "Canvas",
+    "hint": "反复划过胸口，红线落地变黑，线堆向上长成房屋。"
+  },
+  {
+    "id": "15",
+    "folder": "15-christmas-tree-spring-film",
+    "title": "弹簧圣诞树",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "红星压下，五层圆盘弹开再回拢，光球绕树旋转。12 秒。"
+  },
+  {
+    "id": "16",
+    "folder": "16-gift-tree-film",
+    "title": "礼盒圣诞树",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "礼盒依次落位，顶盒整体移走，金星弹起。25 秒。"
+  }
+];
