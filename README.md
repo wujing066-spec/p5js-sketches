@@ -1,6 +1,8 @@
 # p5.js Sketchbook
 
-**[打开互动作品集 ↗](https://wujing066-spec.github.io/p5js-sketches/)**　·　[wujing066-spec](https://github.com/wujing066-spec)
+<!-- entry:start -->
+**[打开互动作品集 · 23 件 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=285c65303a)**　·　[最近作品 15–23 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=285c65303a#recent)　·　[wujing066-spec](https://github.com/wujing066-spec)
+<!-- entry:end -->
 
 这里记录我用代码画画的练习。从字符云、音符和手写字，到握成心脏的手、托起人群的机械手和逐面破碎的镜子。每件作品都可以单独打开，和源码放在同一个目录里。
 
@@ -48,7 +50,7 @@
 
 - `sketches/` 里每件作品一个文件夹。`sketch.js` 存放绘图逻辑，乐谱、文字排版或动画时间线等较长的部分单独放在同级文件。
 - `gallery.js` 决定公开顺序。把新作品追加到列表末尾，首页会自动接着编号。保留原有的 `id` 和文件夹名，已有链接和缩略图就能继续使用。
-- 在仓库根目录运行 `node scripts/update-readme.mjs`，按同一顺序刷新上方的目录表。提交前可用 `node scripts/update-readme.mjs --check` 检查两处是否一致。
+- 在仓库根目录运行 `node scripts/update-readme.mjs`，同步作品表、入口链接和首页资源版本。提交前可用 `node scripts/update-readme.mjs --check` 检查是否一致。
 - `assets/` 存放首页、播放控制和预览逻辑。缩略图在浏览器中实时生成。新作品可在入口末尾载入 `../../assets/thumbnail.js`，把 `data-number` 设为对应的 `id`。默认读取第一张画布，需要指定时刻时可在该脚本中增加分支。
 - `vendor/` 保存运行时依赖。作品采用 p5.js 或原生 Canvas 2D，部分碰撞模拟使用 Matter.js。
 

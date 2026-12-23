@@ -8,6 +8,9 @@
   const count=n=>String(n).padStart(2,'0');
   // 按完整公开目录编号，分类筛选时保持同一个序号。作品 id 仍用于匹配原有缩略图。
   const numbers=new Map(works.map((work,index)=>[work,count(index+1)]));
+  const recent=works.slice(-Number($('#recentLink').dataset.count));
+  $('#total').textContent='共 '+works.length+' 件作品';
+  $('#recentLink').textContent='最近作品 '+numbers.get(recent[0])+'–'+numbers.get(recent.at(-1))+' ↓';
   const cards=new Map(), pending=[];
   let running=false;
 
@@ -87,17 +90,29 @@
     observer.observe(card);
   }
   function filter(kind){
-    visible=works.filter(w=>kind==='全部'||w.kind===kind);
+    visible=kind==='最近'?recent:works.filter(w=>kind==='全部'||w.kind===kind);
     $('#number').textContent=count(visible.length);
     $('#empty').hidden=visible.length>0;
     for(const b of $('#filters').children)b.setAttribute('aria-pressed',b.textContent===kind);
     list.replaceChildren(...visible.map(w=>cards.get(w)));
   }
-  for(const tag of new Set(['全部',...works.map(w=>w.kind)])){
+  for(const tag of new Set(['全部','最近',...works.map(w=>w.kind)])){
     const b=document.createElement('button');
     b.textContent=tag;
-    b.onclick=()=>filter(tag);
+    b.onclick=()=>{
+      filter(tag);
+      if(tag==='最近'||location.hash==='#recent'){
+        history.replaceState(null,'',tag==='最近'?'#recent':'#works');
+      }
+    };
     $('#filters').append(b);
   }
-  filter('全部');
+  function showSection(){
+    const focusRecent=location.hash==='#recent';
+    filter(focusRecent?'最近':'全部');
+    if(focusRecent)$('#works').scrollIntoView({behavior:'instant'});
+  }
+  $('#recentLink').onclick=()=>{if(location.hash==='#recent')showSection()};
+  window.addEventListener('hashchange',showSection);
+  showSection();
 })();
