@@ -18,6 +18,11 @@
     if(id==='08')starfallPreview.advance(155);
     if(id==='15')renderSpringFrame(324);
     if(id==='16')renderGiftFrame(1400);
+    if(id==='ear-words')earFilm.drawFrame(5.52);
+    if(id==='swept-diary')sweepFilm.showFrame(3.23);
+    if(id==='heartbeat')film.frameAt(3.3);
+    if(id==='levitation')film.frameAt(10.88);
+    if(id==='out-of-focus')film.frameAt(6.45);
     const b=document.createElement('canvas');
     b.width=510;b.height=680;
     const ctx=b.getContext('2d');

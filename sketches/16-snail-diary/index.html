@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>蜗牛日记 · p5.js</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;display:grid;place-content:center;background:#11151b;min-height:100vh;min-height:100dvh}
+    #sheet{width:min(100vw,75vh);width:min(100vw,75dvh);aspect-ratio:3 / 4}
+    #sheet canvas{display:block;width:100%!important;height:100%!important}
+    button{position:fixed;right:15px;bottom:14px;padding:10px 14px;border-radius:24px;font:14px system-ui;color:white;background:#101317a6;cursor:pointer;border:1px solid #ffffff4d}
+    button:hover{background:#16191d}
+    @media print{button{display:none}}
+  </style>
+</head>
+<body>
+  <main id="sheet" aria-label="横线本上的小学生日记，写了给蜗牛打伞的故事"></main>
+  <button id="export" type="button" title="保存大图 (S)">保存 PNG</button>
+  <script src="../../vendor/p5.min.js"></script>
+  <script src="hand.js"></script>
+  <script src="sketch.js"></script>
+<script src="../../assets/thumbnail.js?v=3" data-number="snail-diary"></script>
+</body>
+</html>

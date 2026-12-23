@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#141313">
+  <title>耳边的话 · p5.js</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="player" aria-label="耳边的话，十五秒有声动画">
+  <header>
+    <h1>耳边的话</h1>
+    <label class="choose" id="choose" hidden>选择本地底图<input id="photo" type="file" accept="image/*"></label>
+    <div class="sound">
+      <button id="mute" aria-label="静音" title="静音 (M)">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 9h4l5-4.5v15L7 15H3z"/>
+          <path id="on" d="M15.8 8.5a5.5 5.5 0 0 1 0 7M18.5 5.5a9.3 9.3 0 0 1 0 13"/>
+          <path id="off" d="m16.5 9.5 5 5m0-5-5 5" style="display:none"/>
+        </svg>
+      </button>
+      <input type="range" min="0" max="1" step=".01" value=".85" id="volume" aria-label="音量">
+    </div>
+  </header>
+  <div id="art" role="button" tabindex="0" aria-label="播放动画" title="点击播放或暂停">
+    <img id="ear" alt="" draggable="false">
+  </div>
+  <div class="transport">
+    <button id="play" aria-label="播放" title="播放 (空格)" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true" id="playIcon"><path d="M6 3.5 20 12 6 20.5z" fill="currentColor"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true" id="pauseIcon" style="display:none"><path d="M6 4h3v16H6zM15 4h3v16h-3z" fill="currentColor"/></svg>
+    </button>
+    <output id="clock" for="seek">00:00</output>
+    <input type="range" min="0" max="15" value="0" step=".01" id="seek" aria-label="播放位置">
+    <span class="total">00:15</span>
+    <button id="restart" title="重新播放 (R)" aria-label="重新播放">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10a8.2 8.2 0 1 1 1.3 7M4 4.5V10h5.5"/></svg>
+    </button>
+    <button id="fullscreen" title="全屏 (F)" aria-label="全屏">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+    </button>
+  </div>
+  <p id="notice" role="status" hidden></p>
+</main>
+<script src="../../vendor/p5.min.js"></script>
+<script src="sound.js"></script>
+<script src="player.js"></script>
+<script src="ear.js"></script>
+<script src="sketch.js"></script>
+<script src="../../assets/thumbnail.js?v=3" data-number="ear-words"></script>
+</body>
+</html>

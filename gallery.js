@@ -111,5 +111,77 @@ const works = [
     "kind": "动画",
     "tool": "p5.js",
     "hint": "点击播放。27 条「好的收到」伴着提示音从两侧弹出，在白衬衫上叠成领带。9.6 秒。"
+  },
+  {
+    "id": "ear-words",
+    "folder": "15-ear-words",
+    "title": "耳边的话",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "13 句话撞上耳廓，字逐个弹起、下落。点击播放，15 秒。可换本地底图。"
+  },
+  {
+    "id": "snail-diary",
+    "folder": "16-snail-diary",
+    "title": "蜗牛日记",
+    "kind": "静帧",
+    "tool": "p5.js",
+    "hint": "翻开蓝桌上的横线本，读一篇手写日记。按 S 保存。"
+  },
+  {
+    "id": "swept-diary",
+    "folder": "17-swept-diary",
+    "title": "扫走日记",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "点击播放。蓝扫把把字扫出纸面，留下伞下的蜗牛。13 秒。"
+  },
+  {
+    "id": "heart",
+    "folder": "18-heart",
+    "title": "掌心",
+    "kind": "静帧",
+    "tool": "p5.js",
+    "hint": "三只手相互握住手腕，围成一颗水彩心脏。按 S 保存。"
+  },
+  {
+    "id": "heartbeat",
+    "folder": "19-heartbeat",
+    "title": "掌心 · 交握",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "点击播放。三只手伸向彼此，交握成心脏，随心跳一紧一松。13 秒。"
+  },
+  {
+    "id": "cobalt",
+    "folder": "20-cobalt",
+    "title": "悬浮 · 蓝印",
+    "kind": "静帧",
+    "tool": "p5.js",
+    "hint": "钴蓝墨点勾出机械手和四个失重的人。按 S 保存。"
+  },
+  {
+    "id": "levitation",
+    "folder": "21-levitation",
+    "title": "悬浮",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "点击播放。机械手托起四人，人物先后腾空，绕过指尖。20 秒。"
+  },
+  {
+    "id": "prism",
+    "folder": "22-prism",
+    "title": "浮光镜",
+    "kind": "静帧",
+    "tool": "p5.js",
+    "hint": "二十面银镜映出五官和流光。按 R 重新打光，按 S 保存。"
+  },
+  {
+    "id": "out-of-focus",
+    "folder": "23-out-of-focus",
+    "title": "失焦",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "点击播放。镜头靠近一只眼睛，镜片依次碎裂，空镜框随之坠落。20 秒。"
   }
 ];

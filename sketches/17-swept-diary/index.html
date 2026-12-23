@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>扫走日记 · p5.js 有声版</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#10171e;color:#f2f7fc;min-height:100vh;min-height:100dvh;display:grid;place-items:center;font:14px "Microsoft YaHei",sans-serif}
+main{width:min(94vw,calc(75vh - 112px),795px);width:min(94vw,calc(75dvh - 112px),795px)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between}
+header{height:50px}
+h1{font-size:17px;letter-spacing:.12em;font-weight:500}
+#info{color:#bbcbd7;font-size:13px}
+#stage{aspect-ratio:3/4;cursor:pointer}
+#stage canvas{width:100%!important;height:100%!important;display:block}
+footer{height:52px;gap:12px}
+button{background:transparent;color:inherit;border:none;cursor:pointer;padding:5px 0;font:inherit}
+button:hover{color:#91ceff}
+#start{width:35px;white-space:nowrap}
+input{flex:1;min-width:0;accent-color:#60baff;height:25px}
+output{font:14px Consolas,monospace;color:#c0cfde}
+nav{gap:5px;margin-bottom:8px}
+nav button{border-top:2px solid #516170;font:14px Consolas,monospace;flex:1;color:#bac5d0}
+nav button[aria-current=true]{border-color:#64b6ff;color:#83caff}
+@media(max-width:440px){h1{font-size:16px}#info{font-size:12px}footer{gap:6px}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>扫走日记</h1><span id="info">正在绘制…</span></header>
+<div id="stage" role="button" tabindex="0" aria-label="播放或暂停"></div>
+<footer><button id="start" disabled>播放</button><input type="range" aria-label="时间" min="0" max="13" step=".01" value="0" id="seek"><output id="time">0.00 / 13s</output><button id="mute" title="静音 (M)" aria-pressed="false">静音</button></footer>
+<nav id="cuts" aria-label="跳到分镜"></nav>
+</main>
+<script src="../../vendor/p5.min.js"></script>
+<script src="hand.js"></script>
+<script src="notebook.js"></script>
+<script src="broom.js"></script>
+<script src="motion.js"></script>
+<script src="camera.js"></script>
+<script src="sound.js"></script>
+<script src="sketch.js"></script>
+<script src="../../assets/thumbnail.js?v=3" data-number="swept-diary"></script>
+</body>
+</html>

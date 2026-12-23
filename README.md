@@ -2,7 +2,7 @@
 
 **[打开互动作品集 ↗](https://wujing066-spec.github.io/p5js-sketches/)**　·　[wujing066-spec](https://github.com/wujing066-spec)
 
-这里记录我用代码画画的练习。把字母排成云，把音符从纸上扫下来，或者让一团线慢慢长成屋子。每件作品都可以单独打开，和源码放在同一个目录里。
+这里记录我用代码画画的练习。从字符云、音符和手写字，到握成心脏的手、托起人群的机械手和逐面破碎的镜子。每件作品都可以单独打开，和源码放在同一个目录里。
 
 ## 作品目录
 
@@ -26,10 +26,19 @@
 | 12 | [礼盒圣诞树](https://wujing066-spec.github.io/p5js-sketches/sketches/16-gift-tree-film/) | 动画 | 礼盒依次落位，顶盒整体移走，金星弹起。25 秒。 | [p5.js](./sketches/16-gift-tree-film/) |
 | 13 | [滚 · 霓虹弹跳](https://wujing066-spec.github.io/p5js-sketches/sketches/19-neon-bounce/) | 动画 | 点击播放。彩色的「滚」字分批跃下楼梯，每次落地都会响起弹球声。20.4 秒。 | [p5.js](./sketches/19-neon-bounce/) |
 | 14 | [好的收到](https://wujing066-spec.github.io/p5js-sketches/sketches/21-message-tie/) | 动画 | 点击播放。27 条「好的收到」伴着提示音从两侧弹出，在白衬衫上叠成领带。9.6 秒。 | [p5.js](./sketches/21-message-tie/) |
+| 15 | [耳边的话](https://wujing066-spec.github.io/p5js-sketches/sketches/15-ear-words/) | 动画 | 13 句话撞上耳廓，字逐个弹起、下落。点击播放，15 秒。可换本地底图。 | [p5.js](./sketches/15-ear-words/) |
+| 16 | [蜗牛日记](https://wujing066-spec.github.io/p5js-sketches/sketches/16-snail-diary/) | 静帧 | 翻开蓝桌上的横线本，读一篇手写日记。按 S 保存。 | [p5.js](./sketches/16-snail-diary/) |
+| 17 | [扫走日记](https://wujing066-spec.github.io/p5js-sketches/sketches/17-swept-diary/) | 动画 | 点击播放。蓝扫把把字扫出纸面，留下伞下的蜗牛。13 秒。 | [p5.js](./sketches/17-swept-diary/) |
+| 18 | [掌心](https://wujing066-spec.github.io/p5js-sketches/sketches/18-heart/) | 静帧 | 三只手相互握住手腕，围成一颗水彩心脏。按 S 保存。 | [p5.js](./sketches/18-heart/) |
+| 19 | [掌心 · 交握](https://wujing066-spec.github.io/p5js-sketches/sketches/19-heartbeat/) | 动画 | 点击播放。三只手伸向彼此，交握成心脏，随心跳一紧一松。13 秒。 | [p5.js](./sketches/19-heartbeat/) |
+| 20 | [悬浮 · 蓝印](https://wujing066-spec.github.io/p5js-sketches/sketches/20-cobalt/) | 静帧 | 钴蓝墨点勾出机械手和四个失重的人。按 S 保存。 | [p5.js](./sketches/20-cobalt/) |
+| 21 | [悬浮](https://wujing066-spec.github.io/p5js-sketches/sketches/21-levitation/) | 动画 | 点击播放。机械手托起四人，人物先后腾空，绕过指尖。20 秒。 | [p5.js](./sketches/21-levitation/) |
+| 22 | [浮光镜](https://wujing066-spec.github.io/p5js-sketches/sketches/22-prism/) | 静帧 | 二十面银镜映出五官和流光。按 R 重新打光，按 S 保存。 | [p5.js](./sketches/22-prism/) |
+| 23 | [失焦](https://wujing066-spec.github.io/p5js-sketches/sketches/23-out-of-focus/) | 动画 | 点击播放。镜头靠近一只眼睛，镜片依次碎裂，空镜框随之坠落。20 秒。 | [p5.js](./sketches/23-out-of-focus/) |
 
 <!-- gallery:end -->
 
-《滚 · 霓虹弹跳》和《好的收到》的音效由浏览器实时合成。点击画面可播放或暂停，拖动进度条可查看任意一刻。
+有声作品需要点击播放。浏览器会合成弹跳、机械运转、心跳和玻璃碎裂等声音。静帧作品可按 S 保存。
 
 ## 在本地运行
 

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>掌心 · 自然交握版</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e3d9cb;color:#441f1d;min-height:100svh;display:grid;place-items:center;font-family:"Microsoft YaHei",sans-serif}
+main{margin:18px 0;width:min(94vw,61vh,630px)}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:6px}
+header{margin-bottom:14px}h1{margin:0;font:600 24px serif;letter-spacing:.22em}
+#art{background:#f3eae0;aspect-ratio:3/4;box-shadow:0 4px 20px #42271918}
+canvas{width:100%!important;height:auto!important;display:block}
+footer{margin:16px 0 12px}
+input{flex:1;min-width:20px;accent-color:#812923}
+button{font:inherit;font-size:13px;border:0;color:inherit;background:transparent;cursor:pointer;padding:8px 6px;border-radius:4px}
+button:hover,button:focus-visible{background:#640f0810}
+#play{background:#802323;color:white;padding:9px 13px;min-width:64px}
+#time{font:13px monospace}
+nav{border-top:1px solid #48201533;padding-top:8px;gap:0}
+nav button{padding:7px 4px;font-size:clamp(11px,2.9vw,13px)}
+nav button.active{color:#9c241e;box-shadow:inset 0 -1px #a22c24}
+</style></head><body>
+<main>
+<header><h1>掌心</h1><button id="save">保存当前帧</button></header>
+<div id="art"></div>
+<footer><button id="play" disabled>绘制中</button><input type="range" min="0" max="13" value="0" step=".01" aria-label="时间"><output id="time"></output><button id="mute">静音</button></footer>
+<nav aria-label="分镜"></nav>
+</main>
+<script src="../../vendor/p5.min.js"></script>
+<script src="paint.js"></script><script src="paper.js"></script>
+<script src="hands.js"></script><script src="cradle.js"></script><script src="heart.js"></script>
+<script src="sound.js"></script><script src="motion.js"></script><script src="reach.js"></script><script src="grip.js"></script><script src="fingers.js"></script><script src="scene.js"></script><script src="sketch.js"></script>
+<script src="../../assets/thumbnail.js?v=3" data-number="heartbeat"></script>
+</body></html>

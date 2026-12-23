@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>悬浮 · 钴蓝版画动画</title>
+<link rel="stylesheet" href="style.css">
+<script src="../../vendor/p5.min.js"></script>
+<script src="ink.js"></script><script src="joints.js"></script><script src="hand.js"></script>
+<script src="figures.js"></script><script src="poses.js"></script>
+<script src="motion.js"></script><script src="print.js"></script>
+<script src="sound.js"></script><script src="player.js"></script>
+<script src="sketch.js"></script>
+</head>
+<body><main>
+<header><h1>悬浮</h1><span>钴蓝版画练习 &nbsp; / &nbsp; p5.js</span></header>
+<div id="stage" aria-label="四个人随机械手升起、腾空，绕行后悬停"></div>
+<section aria-label="播放控制">
+<input id="seek" type="range" min="0" max="20" step=".001" value="0" aria-label="播放位置">
+<div id="row">
+<button id="play" type="button" disabled>播放</button>
+<button id="rewind" type="button">重播</button>
+<output id="clock">00.0 / 20 s</output>
+<button id="sound" type="button">静音</button>
+<button id="save" type="button">存图</button>
+</div></section>
+</main><script src="../../assets/thumbnail.js?v=3" data-number="levitation"></script>
+</body></html>

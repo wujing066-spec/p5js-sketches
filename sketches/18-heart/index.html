@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>掌心 · p5.js</title>
+<style>
+  body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:#292421}
+  main{aspect-ratio:3/4;width:min(100vw,75vh);width:min(100vw,75dvh)}
+  canvas{display:block;width:100%!important;height:100%!important}
+  button{position:fixed;right:14px;bottom:14px;color:#f6ece0;font:14px system-ui,sans-serif;padding:10px 17px;background:#59201ee0;border:1px solid #ffffff4d;border-radius:25px;cursor:pointer}
+  button:disabled{opacity:.6}
+  @media print{button{display:none}}
+</style>
+</head>
+<body>
+<main id="art" aria-label="水彩画，三只相扣的手围成一颗心脏"></main>
+<button type="button" id="print" disabled>绘制中…</button>
+<script src="../../vendor/p5.min.js"></script>
+<script src="paint.js"></script>
+<script src="heart.js"></script>
+<script src="hands.js"></script>
+<script src="cradle.js"></script>
+<script src="paper.js"></script>
+<script src="sketch.js"></script>
+<script src="../../assets/thumbnail.js?v=3" data-number="heart"></script>
+</body>
+</html>
