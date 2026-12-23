@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极光鼓组 · p5.js</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101b47;color:#f2f6ff;display:grid;place-items:center;min-height:100svh;font:14px/1.4 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+main{width:min(100vw,75svh - 50px,940px)}
+#art{aspect-ratio:3/4;display:grid;background:#234fba}
+canvas{width:100%!important;height:auto!important;display:block}
+footer{display:flex;align-items:center;padding:12px 5px;gap:8px}
+strong{font-size:16px;letter-spacing:.14em;margin-right:auto}
+button{color:inherit;font:inherit;cursor:pointer;background:none;border:1px solid #7588bc;border-radius:4px;padding:7px 12px}
+button:hover,button:focus-visible{background:#2a3e79}
+button:last-child{background:#dbecff;color:#113589;border-color:#deeeff}
+button:disabled{opacity:.5;cursor:progress}
+@media(max-height:480px){main{width:min(100vw,70svh)}strong{display:none}footer{justify-content:center;flex-wrap:wrap}}
+</style>
+<script src="../../vendor/p5.min.js"></script><script src="sketch.js"></script>
+</head>
+<body>
+<main><div id="art"></div><footer>
+<strong>极光鼓组</strong>
+<button id="guide" disabled>显示辅助线</button><button id="save" disabled>保存 PNG</button>
+</footer></main>
+
+<script src="../../assets/thumbnail.js?v=4" data-number="aurora-drums"></script>
+</body></html>

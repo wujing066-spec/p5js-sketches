@@ -183,5 +183,37 @@ const works = [
     "kind": "动画",
     "tool": "p5.js",
     "hint": "点击播放。镜头靠近一只眼睛，镜片依次碎裂，空镜框随之坠落。20 秒。"
+  },
+  {
+    "id": "aurora-drums",
+    "folder": "24-aurora-drums",
+    "title": "极光鼓组",
+    "kind": "静帧",
+    "tool": "p5.js",
+    "hint": "蓝粉色光线穿过鼓皮与镲片。按 G 切换辅助线，按 S 保存。"
+  },
+  {
+    "id": "starlight-beat",
+    "folder": "25-starlight-beat",
+    "title": "极光鼓组 · 星光节拍",
+    "kind": "互动",
+    "tool": "p5.js",
+    "hint": "点击播放 7.5 秒的八拍演奏，或切换到自由演奏，点鼓面和镲片敲出星光。"
+  },
+  {
+    "id": "sky-in-a-cup",
+    "folder": "26-sky-in-a-cup",
+    "title": "杯中云海",
+    "kind": "静帧",
+    "tool": "p5.js",
+    "hint": "白色小飞机飞过玫瑰色的云海，杯沿和银勺映着星光。按 S 保存。"
+  },
+  {
+    "id": "sunset-stir",
+    "folder": "27-sunset-stir",
+    "title": "杯中云海 · 一勺晚霞",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "点击播放。小飞机像方糖一样沉入水中，银勺浮起，把云和水搅成粉白旋纹。18 秒。"
   }
 ];

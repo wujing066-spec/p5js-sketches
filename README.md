@@ -1,10 +1,10 @@
 # p5.js Sketchbook
 
 <!-- entry:start -->
-**[打开互动作品集 · 23 件 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=285c65303a)**　·　[最近作品 15–23 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=285c65303a#recent)　·　[wujing066-spec](https://github.com/wujing066-spec)
+**[打开互动作品集 · 27 件 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=f7bb846632)**　·　[最近作品 19–27 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=f7bb846632#recent)　·　[wujing066-spec](https://github.com/wujing066-spec)
 <!-- entry:end -->
 
-这里记录我用代码画画的练习。从字符云、音符和手写字，到握成心脏的手、托起人群的机械手和逐面破碎的镜子。每件作品都可以单独打开，和源码放在同一个目录里。
+这里记录我用代码画画的练习。可以拨开字母雨，敲击鼓面让星光绽开，也可以看一把银勺把云海搅进杯中。每件作品都可以单独打开，和源码放在同一个目录里。
 
 ## 作品目录
 
@@ -37,10 +37,14 @@
 | 21 | [悬浮](https://wujing066-spec.github.io/p5js-sketches/sketches/21-levitation/) | 动画 | 点击播放。机械手托起四人，人物先后腾空，绕过指尖。20 秒。 | [p5.js](./sketches/21-levitation/) |
 | 22 | [浮光镜](https://wujing066-spec.github.io/p5js-sketches/sketches/22-prism/) | 静帧 | 二十面银镜映出五官和流光。按 R 重新打光，按 S 保存。 | [p5.js](./sketches/22-prism/) |
 | 23 | [失焦](https://wujing066-spec.github.io/p5js-sketches/sketches/23-out-of-focus/) | 动画 | 点击播放。镜头靠近一只眼睛，镜片依次碎裂，空镜框随之坠落。20 秒。 | [p5.js](./sketches/23-out-of-focus/) |
+| 24 | [极光鼓组](https://wujing066-spec.github.io/p5js-sketches/sketches/24-aurora-drums/) | 静帧 | 蓝粉色光线穿过鼓皮与镲片。按 G 切换辅助线，按 S 保存。 | [p5.js](./sketches/24-aurora-drums/) |
+| 25 | [极光鼓组 · 星光节拍](https://wujing066-spec.github.io/p5js-sketches/sketches/25-starlight-beat/) | 互动 | 点击播放 7.5 秒的八拍演奏，或切换到自由演奏，点鼓面和镲片敲出星光。 | [p5.js](./sketches/25-starlight-beat/) |
+| 26 | [杯中云海](https://wujing066-spec.github.io/p5js-sketches/sketches/26-sky-in-a-cup/) | 静帧 | 白色小飞机飞过玫瑰色的云海，杯沿和银勺映着星光。按 S 保存。 | [p5.js](./sketches/26-sky-in-a-cup/) |
+| 27 | [杯中云海 · 一勺晚霞](https://wujing066-spec.github.io/p5js-sketches/sketches/27-sunset-stir/) | 动画 | 点击播放。小飞机像方糖一样沉入水中，银勺浮起，把云和水搅成粉白旋纹。18 秒。 | [p5.js](./sketches/27-sunset-stir/) |
 
 <!-- gallery:end -->
 
-有声作品需要点击播放。浏览器会合成弹跳、机械运转、心跳和玻璃碎裂等声音。静帧作品可按 S 保存。
+有声作品需要点击播放。浏览器会合成弹跳、机械运转、心跳、玻璃碎裂、鼓点和搅拌等声音。静帧作品可按 S 保存。
 
 ## 在本地运行
 

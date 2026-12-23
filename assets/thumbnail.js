@@ -23,6 +23,8 @@
     if(id==='heartbeat')film.frameAt(3.3);
     if(id==='levitation')film.frameAt(10.88);
     if(id==='out-of-focus')film.frameAt(6.45);
+    if(id==='starlight-beat')drumFilm.paint(5.17);
+    if(id==='sunset-stir')cupFilm.paint(12.42);
     const b=document.createElement('canvas');
     b.width=510;b.height=680;
     const ctx=b.getContext('2d');

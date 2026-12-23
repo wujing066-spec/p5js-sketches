@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1231">
+<title>极光鼓组 · 星光节拍</title>
+<link rel="stylesheet" href="style.css">
+<script src="../../vendor/p5.min.js"></script>
+<script src="sound.js"></script>
+<script src="player.js"></script>
+<script src="sketch.js"></script>
+</head>
+<body>
+<main>
+  <div id="stage" aria-label="极光鼓组，点击播放，或切换到自由演奏敲击鼓面"></div>
+  <section>
+    <header><div class="mark" aria-hidden="true">✦</div><h1>极光鼓组</h1></header>
+    <div class="meter">96 BPM <span>/</span> 4⁄4 <span>/</span> 7.5 s</div>
+    <div class="mode" role="group" aria-label="演奏模式">
+      <button id="auto" aria-pressed="true">自动演奏</button><button id="free" aria-pressed="false">自由演奏</button>
+    </div>
+    <div id="transport">
+      <div id="steps" aria-label="八拍节奏"></div>
+      <div class="progress"><input id="seek" type="range" min="0" max="7.5" step=".001" value="0" aria-label="演奏进度"><output id="time">0.00 s</output></div>
+    </div>
+    <div id="pads" hidden></div>
+    <div class="controls">
+      <button id="play" disabled>准备中…</button>
+      <button id="replay">重播</button>
+      <button id="labels" hidden aria-pressed="false">显示鼓名</button>
+      <button id="mute" aria-pressed="false">静音</button>
+      <input type="range" id="gain" min="0" max="1" value=".8" step=".01" aria-label="音量">
+    </div>
+    <p id="tip">点击画面播放或暂停，拖动进度条查看每一次击打。</p>
+  </section>
+</main>
+
+<script src="../../assets/thumbnail.js?v=4" data-number="starlight-beat"></script>
+</body></html>
