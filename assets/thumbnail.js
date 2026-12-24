@@ -25,6 +25,8 @@
     if(id==='out-of-focus')film.frameAt(6.45);
     if(id==='starlight-beat')drumFilm.paint(5.17);
     if(id==='sunset-stir')cupFilm.paint(12.42);
+    if(id==='star-puff-wind')window.drawSecond(5.35);
+    if(id==='apple-orbit')window.drawSecond(15.98);
     const b=document.createElement('canvas');
     b.width=510;b.height=680;
     const ctx=b.getContext('2d');

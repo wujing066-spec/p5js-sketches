@@ -215,5 +215,29 @@ const works = [
     "kind": "动画",
     "tool": "p5.js",
     "hint": "点击播放。小飞机像方糖一样沉入水中，银勺浮起，把云和水搅成粉白旋纹。18 秒。"
+  },
+  {
+    "id": "star-puff",
+    "folder": "28-star-puff",
+    "title": "星芒蒲公英",
+    "kind": "静帧",
+    "tool": "p5.js",
+    "hint": "小刺猬背上的蒲公英映着粉色星光。按 R 重新排列飞絮，按 S 保存。"
+  },
+  {
+    "id": "star-puff-wind",
+    "folder": "29-star-puff-wind",
+    "title": "星芒蒲公英 · 风起",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "风从左侧吹来，刺猬眨了眨眼，蒲公英从背上飘向星空。14 秒，点击暂停或继续。"
+  },
+  {
+    "id": "apple-orbit",
+    "folder": "30-apple-orbit",
+    "title": "苹果里的鱼群",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "苹果落地，六片厚薄不一的果肉依次升起，七尾金鱼分三拨绕着果片向上游。16 秒，点击暂停或继续。"
   }
 ];

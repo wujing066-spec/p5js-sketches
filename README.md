@@ -1,7 +1,7 @@
 # p5.js Sketchbook
 
 <!-- entry:start -->
-**[打开互动作品集 · 27 件 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=f7bb846632)**　·　[最近作品 19–27 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=f7bb846632#recent)　·　[wujing066-spec](https://github.com/wujing066-spec)
+**[打开互动作品集 · 30 件 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=f1e22a7728)**　·　[最近作品 22–30 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=f1e22a7728#recent)　·　[wujing066-spec](https://github.com/wujing066-spec)
 <!-- entry:end -->
 
 这里记录我用代码画画的练习。可以拨开字母雨，敲击鼓面让星光绽开，也可以看一把银勺把云海搅进杯中。每件作品都可以单独打开，和源码放在同一个目录里。
@@ -41,6 +41,9 @@
 | 25 | [极光鼓组 · 星光节拍](https://wujing066-spec.github.io/p5js-sketches/sketches/25-starlight-beat/) | 互动 | 点击播放 7.5 秒的八拍演奏，或切换到自由演奏，点鼓面和镲片敲出星光。 | [p5.js](./sketches/25-starlight-beat/) |
 | 26 | [杯中云海](https://wujing066-spec.github.io/p5js-sketches/sketches/26-sky-in-a-cup/) | 静帧 | 白色小飞机飞过玫瑰色的云海，杯沿和银勺映着星光。按 S 保存。 | [p5.js](./sketches/26-sky-in-a-cup/) |
 | 27 | [杯中云海 · 一勺晚霞](https://wujing066-spec.github.io/p5js-sketches/sketches/27-sunset-stir/) | 动画 | 点击播放。小飞机像方糖一样沉入水中，银勺浮起，把云和水搅成粉白旋纹。18 秒。 | [p5.js](./sketches/27-sunset-stir/) |
+| 28 | [星芒蒲公英](https://wujing066-spec.github.io/p5js-sketches/sketches/28-star-puff/) | 静帧 | 小刺猬背上的蒲公英映着粉色星光。按 R 重新排列飞絮，按 S 保存。 | [p5.js](./sketches/28-star-puff/) |
+| 29 | [星芒蒲公英 · 风起](https://wujing066-spec.github.io/p5js-sketches/sketches/29-star-puff-wind/) | 动画 | 风从左侧吹来，刺猬眨了眨眼，蒲公英从背上飘向星空。14 秒，点击暂停或继续。 | [p5.js](./sketches/29-star-puff-wind/) |
+| 30 | [苹果里的鱼群](https://wujing066-spec.github.io/p5js-sketches/sketches/30-apple-orbit/) | 动画 | 苹果落地，六片厚薄不一的果肉依次升起，七尾金鱼分三拨绕着果片向上游。16 秒，点击暂停或继续。 | [p5.js](./sketches/30-apple-orbit/) |
 
 <!-- gallery:end -->
 
