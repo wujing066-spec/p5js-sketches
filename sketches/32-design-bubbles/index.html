@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>设计师的泡泡纸 · 点按气泡</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#141519;color:#fff;height:100%;font-family:system-ui,sans-serif;overflow:hidden}
+body,main{display:grid;place-items:center}
+main{position:relative;width:min(100vw,75vh,75dvh);aspect-ratio:3/4}
+canvas{display:block;width:100%!important;height:auto!important;opacity:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.ready canvas{opacity:1}
+#wait{position:absolute;font-size:14px;letter-spacing:.14em;opacity:.78}
+nav{display:none;position:absolute;bottom:15px;right:15px;gap:7px}
+.ready nav{display:flex}
+button{display:grid;place-items:center;color:white;background:#161824bd;backdrop-filter:blur(10px);width:38px;height:38px;border:1px solid #ffffff42;border-radius:50%;box-shadow:0 1px 4px #0002;cursor:pointer}
+button:disabled{opacity:.6;cursor:default}
+button:hover:not(:disabled){background:#151823}
+svg{display:block;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;width:20px;height:20px}
+#mute[aria-pressed=true] .on,#mute[aria-pressed=false] .off{display:none}
+@media(min-aspect-ratio: 9/10){nav{left:calc(100% + 15px);right:auto;flex-direction:column}}
+@media(max-aspect-ratio: 2/3){nav{bottom:-50px;left:50%;right:auto;transform:translateX(-50%)}}
+</style>
+<script src="../../vendor/p5.min.js"></script>
+<script src="material.js"></script>
+<script src="foley.js"></script>
+<script src="sound.js"></script>
+<script src="sketch.js"></script>
+</head>
+<body>
+<main id="piece">
+<div id="wait">正在铺开泡泡纸…</div>
+<nav aria-label="交互控制">
+<button id="mute" aria-label="静音" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z"/><path class="on" d="M15.5 9Q18 12 15.5 15M18.4 6Q24 12 18.4 18"/><path class="off" d="M16 10L21 15M16 15L21 10"/></svg></button>
+<button id="reset" title="恢复全部气泡 (R)" aria-label="恢复全部气泡"><svg viewBox="0 0 24 24"><path d="M4 10A8 8 0 1 1 5 16M4 4V10H10"/></svg></button>
+</nav>
+</main>
+<script src="../../assets/thumbnail.js?v=6" data-number="design-bubbles"></script>
+</body>
+</html>

@@ -239,5 +239,21 @@ const works = [
     "kind": "动画",
     "tool": "p5.js",
     "hint": "苹果落地，六片厚薄不一的果肉依次升起，七尾金鱼分三拨绕着果片向上游。16 秒，点击暂停或继续。"
+  },
+  {
+    "id": "hangzhou-book",
+    "folder": "31-hangzhou-book",
+    "title": "翻开杭州",
+    "kind": "动画",
+    "tool": "p5.js",
+    "hint": "点击播放。翻动立体书，从三潭印月、雷峰塔和拱宸桥一路看到钱江新城的烟花。36 秒，可选镜头或慢放翻页。"
+  },
+  {
+    "id": "design-bubbles",
+    "folder": "32-design-bubbles",
+    "title": "设计师的泡泡纸",
+    "kind": "互动",
+    "tool": "p5.js",
+    "hint": "点按气泡，图标碎片在透明膜内碰撞，慢慢滑到泡底。按 R 恢复，M 静音，S 保存。"
   }
 ];

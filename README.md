@@ -1,10 +1,10 @@
 # p5.js Sketchbook
 
 <!-- entry:start -->
-**[打开互动作品集 · 30 件 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=f1e22a7728)**　·　[最近作品 22–30 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=f1e22a7728#recent)　·　[wujing066-spec](https://github.com/wujing066-spec)
+**[打开互动作品集 · 32 件 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=e223938c63)**　·　[最近作品 24–32 ↗](https://wujing066-spec.github.io/p5js-sketches/?v=e223938c63#recent)　·　[wujing066-spec](https://github.com/wujing066-spec)
 <!-- entry:end -->
 
-这里记录我用代码画画的练习。可以拨开字母雨，敲击鼓面让星光绽开，也可以看一把银勺把云海搅进杯中。每件作品都可以单独打开，和源码放在同一个目录里。
+这里记录我用代码画画的练习。可以拨开字母雨，敲响架子鼓，翻开一本杭州立体书，或是捏一捏装着设计软件图标的泡泡纸。每件作品都可以单独打开，和源码放在同一个目录里。
 
 ## 作品目录
 
@@ -44,10 +44,12 @@
 | 28 | [星芒蒲公英](https://wujing066-spec.github.io/p5js-sketches/sketches/28-star-puff/) | 静帧 | 小刺猬背上的蒲公英映着粉色星光。按 R 重新排列飞絮，按 S 保存。 | [p5.js](./sketches/28-star-puff/) |
 | 29 | [星芒蒲公英 · 风起](https://wujing066-spec.github.io/p5js-sketches/sketches/29-star-puff-wind/) | 动画 | 风从左侧吹来，刺猬眨了眨眼，蒲公英从背上飘向星空。14 秒，点击暂停或继续。 | [p5.js](./sketches/29-star-puff-wind/) |
 | 30 | [苹果里的鱼群](https://wujing066-spec.github.io/p5js-sketches/sketches/30-apple-orbit/) | 动画 | 苹果落地，六片厚薄不一的果肉依次升起，七尾金鱼分三拨绕着果片向上游。16 秒，点击暂停或继续。 | [p5.js](./sketches/30-apple-orbit/) |
+| 31 | [翻开杭州](https://wujing066-spec.github.io/p5js-sketches/sketches/31-hangzhou-book/) | 动画 | 点击播放。翻动立体书，从三潭印月、雷峰塔和拱宸桥一路看到钱江新城的烟花。36 秒，可选镜头或慢放翻页。 | [p5.js](./sketches/31-hangzhou-book/) |
+| 32 | [设计师的泡泡纸](https://wujing066-spec.github.io/p5js-sketches/sketches/32-design-bubbles/) | 互动 | 点按气泡，图标碎片在透明膜内碰撞，慢慢滑到泡底。按 R 恢复，M 静音，S 保存。 | [p5.js](./sketches/32-design-bubbles/) |
 
 <!-- gallery:end -->
 
-有声作品需要点击播放。浏览器会合成弹跳、机械运转、心跳、玻璃碎裂、鼓点和搅拌等声音。静帧作品可按 S 保存。
+有声作品需要点击画面或播放按钮。多数音效由浏览器实时合成，《设计师的泡泡纸》使用代码内附的短音效。静帧作品可按 S 保存。
 
 ## 在本地运行
 

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>翻开杭州 · 折页展开版</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1820;color:#eef5f0;font:14px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;display:grid;place-content:center;min-height:100svh}
+.wrap{max-width:1130px;display:flex;align-items:center;gap:clamp(26px,4vw,72px);margin:20px auto}
+section{width:min(55vw,calc((100svh - 150px)*.75));margin:auto}
+main{background:#132736;aspect-ratio:3/4;display:grid;place-items:center;position:relative;border-radius:3px;overflow:hidden}
+main:empty:before{content:"正在铺开书页…";color:#a7cac8}
+canvas{display:block;width:100%!important;height:auto!important;cursor:pointer}
+nav,.bar{display:flex;justify-content:space-between;align-items:center;gap:9px}
+nav{padding-top:13px;font-size:13px;font-variant-numeric:tabular-nums}
+button{border:1px solid #3a545e;background:#10232f;color:inherit;cursor:pointer;border-radius:5px;font:inherit;padding:6px 10px;white-space:nowrap}
+button:hover,button.active{border-color:#cbe8dc;background:#cbe8dc;color:#143138}button:focus-visible{outline:2px solid #f3b66b}
+input{accent-color:#bcefe6;min-width:25px;flex:1;cursor:pointer}
+#chapters{padding-top:10px;gap:5px}#chapters button{flex:1;font-size:clamp(11px,2.9vw,13px);padding:5px 2px}
+aside{width:min(34vw,365px);min-width:260px}
+h1{font:500 36px/1.5 "Songti SC",STSong,SimSun,serif;letter-spacing:.12em;margin:0}
+h2{font-size:19px;margin:21px 0 5px;letter-spacing:.06em;font-weight:550}
+em{font:12px monospace;color:#edc890;letter-spacing:.11em}
+p{line-height:1.85;color:#c2d6da;min-height:4.2em;margin:7px 0 13px}
+small{color:#9fc3c6;display:block;font-size:12px}
+#shots{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:12px 0 17px}
+#shots button{font:14px/25px ui-monospace,Consolas,monospace;padding:4px 0}
+#shots button.active{box-shadow:0 0 15px #cbe8dc19}
+.bar{margin-top:19px;border-top:1px solid #28424a;padding-top:18px;font-size:13px}
+.bar button{flex:1;padding:6px}
+#info{min-height:212px}
+#turns,#details{margin:7px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+#turns button,#details button{padding:6px 2px;font-size:12px}
+#turns button.on,#details button.on{border-color:#edc890;color:#edc890;background:#233139}
+#turns button:hover,#details button:hover{background-color:#edc890;color:#152934}
+#details button:before{content:"▷";margin-right:4px;font-size:10px}
+#meta{margin-top:4px;letter-spacing:.055em;color:#9ac4c6;font-variant-numeric:tabular-nums}
+@media(max-width:780px),(max-height:625px){body{display:block}.wrap{display:block;margin:12px auto}section,aside{width:min(calc(100vw - 24px),max(310px,calc((100svh - 136px)*.75)));min-width:0;margin:0 auto}aside{padding:25px 0}h1{font-size:27px}#info{min-height:0}p{min-height:0}}
+@media(max-width:420px){nav{gap:5px}nav button{padding:5px 7px}nav output{font-size:11px}}
+</style>
+<script src="../../vendor/p5.min.js"></script><script src="sound.js"></script><script src="sketch.js"></script>
+</head><body><div class="wrap">
+<section><main></main>
+<nav><button id="toggle">播放</button><input type="range" min="0" max="36" step=".001" value="0" aria-label="动画时间"><output>00.00 / 36 s</output><button id="mute" aria-pressed="false">静音</button></nav>
+<nav id="chapters"><button data-t="0">三潭印月</button><button data-t="10.5">雷峰塔</button><button data-t="19.25">拱宸桥</button><button data-t="28.5">钱江新城</button></nav></section>
+<aside><em>HANGZHOU　/　31</em><h1>翻开杭州</h1><small>点画面播放或暂停，点镜号查看画帧</small>
+<div id="shots"></div>
+<small>翻页慢放　·　0.5 倍速</small><div id="turns" style="margin-bottom:12px"></div>
+<small>细节回看　·　点选后从该处播放</small><div id="details"></div>
+<div id="info"><h2 id="title"></h2><small id="meta"></small><p id="desc"></p><small>运镜</small><p id="move"></p></div>
+<div class="bar"><button id="prev">← 上一帧</button><button id="next">下一帧 →</button><button id="save">保存画帧</button></div>
+</aside></div>
+<script>
+const shots=[[0,"柳下灯影","贴水特写",0,"柳条轻晃，石塔灯孔微亮。粉色小花擦过莲瓣纹，落在湖上，漾开三圈细纹。","沿石塔左侧贴水滑行。焦点先落在灯孔，随着花朵下落，慢慢带出右侧的水面。",70],[2.25,"三潭全貌","贴水升高",0,"石塔逐渐退到左侧，落花仍然漂在湖面。三座石塔和游船慢慢进入同一幅画。","接着前一镜向上后退，先看到塔与塔之间的水面，再看见整本书的弧面。",168],[3.75,"白鹭掠湖","横向跟拍",0,"白鹭从柳梢飞出，振翅后短暂滑翔，羽毛尖掠过远山。","迎向左侧的白鹭，与它并飞。视线跟随翅尖抬起，逐渐让出远处的鸟群。",257],[6.125,"湖畔起风","跟拍转环绕",0,"白鹭飞离湖面，右下角的纸页随风抬起，远山、柳树与石塔沿折痕收拢。","沿鸟群的方向滑向右侧纸角，拉开距离，让翻起的页边和下面的暖色纸面同时入画。",357],[7.875,"湖景收折","斜侧全景",0,"湖上的纸片慢慢贴平。卷页下先露出折好的枫林和塔檐，远山的折面开始分离。","绕到书脊左侧，保持看到卷页的正反两面，跟住纸景被牵起的第一道折痕。",415],[9,"塔檐层叠","侧移降机位",1,"书页往左落，折在一起的塔檐从下到上逐层拉开，前景枫树晚一步立起。","沿书脊降低视线，让塔顶从纸面升向晚霞。等纸片立稳，再靠近塔身。",451],[10.5,"檐角风铃","低角度环绕",1,"雷峰塔立在夕照里，塔窗泛着金光。铜铃随风摇动，铃舌与流苏稍慢半拍。","从塔的全貌靠近檐角，沿着一排飞檐转向铜铃，将落日留在左侧。",593],[13.5,"日落山间","中景缓移",1,"飞檐与归鸟掠过太阳。山脊一点点遮住夕阳，天际还留着一抹橙红。","从铜铃沿屋檐退回塔身，视线微微下移，等最后一线阳光沉进山里。",701],[15.625,"暮色翻页","升高俯拍",1,"塔身收低，五层檐口重新叠合。右页弯起，下面露出贴着纸面的运河人家。","在塔顶上方沿弧线抬高，俯看楼阁收折与河岸展开。",803],[17.5,"石桥舒展","俯拍转平视",2,"两岸屋舍先折起，随后三孔石桥从中缝向两岸展开。小船与花枝在前景立稳。","从纸页上方顺着桥栏下移，跟着纸面回落，接近桥心时转为平视。",877],[19.25,"白猫轻跃","低位跟拍",2,"白猫屈腿轻跃，前爪落地时带起几片花瓣。猫尾扬起，脚步慢下来。","沿桥顶跟住起跳和落地，随后视线跟着一片花瓣滑过桥栏，向河面下降。",1007],[22.25,"一桨灯影","下摇转跟船",2,"花瓣落到船边。船桨划开水面，灯笼轻摆，窗格倒影随波晃动。","从桥栏顺势下探，靠近船舷。焦点从花瓣移到窗格，桥拱退入后景。",1120],[24,"船过页边","贴水横移",2,"船驶向岸边，两岸纸屋开始倾斜，右下方的书页卷起，江水的蓝色从底下透出来。","贴着船舷向后滑，延续船的方向，带出正在抬起的纸角。",1193],[25.375,"桥景收折","右侧绕行",2,"纸桥两侧随卷页合拢，桥面顺着折缝贴回纸上。下一张折页露出月牙形的屋顶。","向右绕过书脊，稍稍抬高机位，让观众看见折在页上的城市轮廓。",1259],[26.75,"纸城立起","斜侧降机位",3,"楼群的几道折痕逐一拉开，金色球体从对折的两面撑圆，右岸的月牙屋顶抬起。","在书的右前方稍停，等纸景展开，沿着亮起的窗格降到江边。",1309],[28.5,"钱江灯影","侧移转全景",3,"金色玻璃幕墙上掠过一道亮光，倒影浮动。杭州大剧院的月牙形屋顶从右侧进入。","沿着金色弧面向右滑行，再退到江面上方，让两座地标同框。",1390],[30.75,"追随烟花","仰拍上摇",3,"金色焰火越过钱江新城，粉色和湖蓝色的小烟花先后展开。","沿着第一道焰火向上摇。让建筑逐渐退出画面，顺着新升起的光线靠近夜空。",1518],[33.125,"最后的星火","烟花近景",3,"一簇金色烟花占满夜空，细小的火星拖着弧线落下，闪烁几次，渐次消失。","镜头停在烟花上，轻轻跟随余烬下落。夜空逐渐暗至全黑。",1600]];
+const get=id=>document.getElementById(id),slider=document.querySelector('input'),button=get('toggle'),labels=[...document.querySelectorAll('[data-t]')];
+const pad=x=>String(x).padStart(2,'0');
+const turns=[['湖畔到塔下',6.125,10.875],['塔下到石桥',15.5,20.25],['石桥到新城',24.25,29]];
+const turnKeys=turns.map(([name,start,end])=>{
+ const b=document.createElement('button');b.textContent=name;b.title=start+' – '+end+' 秒';
+ b.onclick=()=>{if(window.filmReady)Film.review(start,end);b.blur()};
+ get('turns').appendChild(b);return b
+});
+const details=[['花落湖面',0,2.25],['白鹭展翅',4.5,6.125],['檐角风铃',11.5,13.5],['猫爪落地',20.38,22.25],['船灯水纹',22.25,24.25],['江畔流光',27.95,30.75]];
+const jumps=details.map(([name,start,end])=>{
+ const b=document.createElement('button');b.textContent=name;b.title=start+' 秒 · '+name;
+ b.onclick=()=>{if(window.filmReady){Film.seek(start);Film.toggle()}b.blur()};
+ get('details').appendChild(b);return b
+});
+let current=-1;
+const keys=shots.map((data,j)=>{
+ let b=document.createElement('button');b.textContent=pad(j+1);b.title=data[1];b.ariaLabel='镜头 '+(j+1)+' '+data[1];
+ b.onclick=()=>{if(window.filmReady)Film.seek(data[6]/48);b.blur()};get('shots').appendChild(b);return b
+});
+slider.oninput=()=>{if(window.filmReady)Film.seek(+slider.value)};
+get('mute').onclick=()=>{
+ const m=BookSounds.mute();get('mute').textContent=m?'开声':'静音';
+ get('mute').setAttribute('aria-pressed',String(m));get('mute').blur()
+};
+button.onclick=()=>{if(window.filmReady)Film.toggle();button.blur()};
+labels.forEach(b=>b.onclick=()=>{if(window.filmReady){Film.seek(+b.dataset.t);Film.toggle()}b.blur()});
+get('prev').onclick=()=>{if(window.filmReady)Film.seek(window.filmTime-1/48)};
+get('next').onclick=()=>{if(window.filmReady)Film.seek(window.filmTime+1/48)};
+get('save').onclick=()=>{
+ if(!window.filmReady)return;
+ Film.seek(window.filmTime);
+ const a=document.createElement('a');
+ a.download='翻开杭州-'+pad(current+1)+'-'+window.filmTime.toFixed(3)+'s.png';
+ a.href=document.querySelector('canvas').toDataURL('image/png');a.click()
+};
+function refreshControls(){
+ if(window.filmReady){let t=window.filmTime;
+ slider.value=t;button.textContent=Film.active()?'暂停':t>=36?'重播':'播放';
+ document.querySelector('output').textContent=t.toFixed(2).padStart(5,'0')+' / 36 s';
+ turnKeys.forEach((b,i)=>b.classList.toggle("on",Film.reviewing()&&t>=turns[i][1]&&t<turns[i][2]));
+ jumps.forEach((b,i)=>b.classList.toggle('on',t>=details[i][1]&&t<details[i][2]));
+ let j=0;while(j<17&&t>=shots[j+1][0])j++;
+ if(j!==current){
+   current=j;const [a,name,scale,ch,desc,move]=shots[j],end=shots[j+1]?.[0]??36;
+   labels.forEach((b,i)=>b.classList.toggle('active',i===ch));
+   keys.forEach((b,i)=>b.classList.toggle('active',i===j));
+   get('title').textContent=pad(j+1)+'　'+name;
+   get('meta').textContent=a.toFixed(2)+' – '+end.toFixed(2)+' 秒　·　'+scale;
+   get('desc').textContent=desc;get('move').textContent=move
+ }}
+ requestAnimationFrame(refreshControls)}
+refreshControls()
+</script><script src="../../assets/thumbnail.js?v=6" data-number="hangzhou-book"></script>
+</body></html>
